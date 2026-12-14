@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrustGuard AI</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-icon">🛡</div><div><strong>TrustGuard <span>AI</span></strong><small>Digital safety platform</small></div></div>
+    <div class="nav-label">WORKSPACE</div>
+    <nav>
+      <button class="nav-item active" data-page="dashboard"><span>▦</span> Dashboard</button>
+      <button class="nav-item" data-page="message"><span>✉</span> Message scanner</button>
+      <button class="nav-item" data-page="url"><span>↗</span> URL scanner</button>
+      <button class="nav-item" data-page="phone"><span>◉</span> Phone checker</button>
+      <button class="nav-item" data-page="username"><span>♙</span> Username check</button>
+      <button class="nav-item" data-page="history"><span>◷</span> Scan history</button>
+      <button class="nav-item" data-page="reports"><span>⚑</span> Report center</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="status-dot"></div><div><b>Demo mode</b><small>Local rule-based checks</small></div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div class="breadcrumb">Workspace <span>/</span> <b id="page-title">Dashboard</b></div><div class="top-actions"><span class="pill"><i></i> System operational</span><div class="avatar">TG</div></div></header>
+    <div class="content" id="content"></div>
+    <footer>TrustGuard AI <span>•</span> College project prototype <span>•</span> Demo results are not proof of fraud</footer>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body></html>
